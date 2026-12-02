@@ -1,0 +1,7 @@
+method,avg_features,n_clients,proved,violated,uncertain,unknown,sufficient_rate_pct,failure_rate_pct
+SHAP Top-1,1.0,100,46,54,0,0,46.0,54.0
+SHAP Top-3,3.0,100,50,50,0,0,50.0,50.0
+SHAP Top-5,5.0,100,50,50,0,0,50.0,50.0
+SHAP Top-7,7.0,100,50,50,0,0,50.0,50.0
+SHAP Top-|AXp| (budget-matched),3.83,100,50,50,0,0,50.0,50.0
+FormalGuard AXp (ours),3.83,100,100,0,0,0,100.0,0.0

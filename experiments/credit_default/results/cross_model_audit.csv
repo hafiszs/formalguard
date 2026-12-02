@@ -1,0 +1,5 @@
+model,accuracy,roc_auc,compile_ms,rule_3mo_status,rule_3mo_ms,rule_4mo_nopay_status,rule_4mo_nopay_ms,sex_fairness_status,sex_fairness_ms,robust_pay_amt1_5k,robust_ms,axp_size,axp_minimal,axp_ms,axp_features
+decision_tree,0.8172,0.7423,62.6,VIOLATED,103.9,VIOLATED,35.3,PROVED,52.1,PROVED,35.8,4,True,66.5,"EDUCATION, PAY_0, BILL_AMT1, PAY_AMT5"
+random_forest,0.8043,0.7623,239.3,VIOLATED,55.1,VIOLATED,60.8,VIOLATED,221.2,PROVED,53.1,10,True,246.8,"PAY_0, PAY_2, PAY_3, PAY_4, PAY_5, BILL_AMT4, BILL_AMT5, PAY_AMT1, PAY_AMT2, PAY_AMT3"
+gradient_boosting,0.8182,0.7635,47.2,VIOLATED,21.4,VIOLATED,29.8,PROVED,16.8,PROVED,34.1,6,True,69.9,"PAY_0, PAY_2, PAY_3, PAY_6, BILL_AMT1, PAY_AMT3"
+xgboost,0.8192,0.7641,52.6,VIOLATED,29.5,VIOLATED,28.2,PROVED,17.2,PROVED,26.3,7,True,57.3,"PAY_0, PAY_2, PAY_3, PAY_5, PAY_6, BILL_AMT1, PAY_AMT1"
